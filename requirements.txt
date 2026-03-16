@@ -1,0 +1,12 @@
+google-generativeai
+python-dotenv
+PyPDF2
+python-docx
+tqdm
+pyyaml
+google-generativeai
+python-dotenv
+PyPDF2
+python-docx
+tqdm
+pyyaml
